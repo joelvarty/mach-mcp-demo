@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(*)",
+      "Edit(*)",
+      "Write(*)",
+      "Read(*)",
+      "Glob(*)",
+      "Grep(*)",
+      "mcp__*"
+    ]
+  },
+  "skills": {
+    "create-blog-post": {
+      "description": "Create a new blog post in Agility CMS with optional image upload",
+      "path": ".claude/skills/create-blog-post.md"
+    },
+    "agility-component": {
+      "description": "Create a complete Agility CMS component: component model, content models, React component, page integration, and generate preview links",
+      "path": ".claude/skills/agility-component.md"
+    }
+  }
+}
